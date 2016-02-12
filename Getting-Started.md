@@ -2,6 +2,10 @@
 Install all the required things to get started:
 - [Node.js](https://nodejs.org/en/)
 
+After node is install, install all the project dependencies.
+
+`$ npm install`
+
 ## Recommended Tools
 It's also highly recommended to install Ngrok, as it will make developing with `webhooks` significantly easier, along with Nodemon.
 
