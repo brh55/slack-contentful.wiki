@@ -1,4 +1,3 @@
-# Getting Started
 Install all the required things to get started:
 - [Node.js](https://nodejs.org/en/)
 
