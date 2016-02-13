@@ -22,10 +22,3 @@ To start the server, run the command:
 However, it's best to use Nodemon as your changes will automatically reload the server:
 
  `$ nodemon`
-
-## Unit Testing
-To run your unit test, run the following command: 
-
-`$ npm test`
-
-All unit test are run against the `example.env` file. It's best set this as your `.env` file to run your unit test 
