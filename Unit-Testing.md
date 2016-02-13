@@ -1,4 +1,3 @@
-# Unit Testing
 This repository uses [nodeunit](https://github.com/caolan/nodeunit) as it's primary unit testing framework. Check out the [documentation](https://github.com/caolan/nodeunit/blob/master/README.md) to learn more.
 
 To run the unit test, run the following command: 
